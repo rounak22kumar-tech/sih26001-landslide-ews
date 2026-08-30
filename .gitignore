@@ -1,0 +1,36 @@
+# Python
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Environment variables (NEVER commit secrets)
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# Data files (too large for git)
+*.tif
+*.geotiff
+*.nc
+*.hdf5
+*.h5
+*.zip
+data/raw/
+data/processed/
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
